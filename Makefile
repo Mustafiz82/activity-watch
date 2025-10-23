@@ -60,7 +60,8 @@ build: aw-core/.git
 	make --directory=aw-client build
 	make --directory=aw-core build
 #	Needed to ensure that the server has the correct version set
-	python -c "import aw_server; print(aw_server.__version__)"
+# 	python -c "import aw_server; print(aw_server.__version__)"
+	poetry run python -c "import aw_server; print(aw_server.__version__)"
 
 
 # Install
